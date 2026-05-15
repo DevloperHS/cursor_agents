@@ -1,0 +1,28 @@
+{
+  "name": "cursor-composio-cli",
+  "version": "1.0.0",
+  "description": "Cursor SDK CLI agent with Composio tool integrations",
+  "type": "module",
+  "scripts": {
+    "start": "ts-node index.ts"
+  },
+  "keywords": [
+    "cursor",
+    "composio",
+    "agents",
+    "mcp",
+    "cli"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@composio/core": "^0.10.0",
+    "@composio/openai-agents": "^0.9.2",
+    "@cursor/sdk": "^1.0.12",
+    "dotenv": "^17.4.2"
+  }
+}

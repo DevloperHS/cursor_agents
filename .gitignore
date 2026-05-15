@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+.env.local
+.env.*.local
+
+# build output
+dist/
+.next/
+out/
+build/
+
+# logs & caches
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.cache/
+.turbo/
+
+# typescript
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# local-only: other agent variants (repo ships index.ts + composio-runtime.ts only)
+cursor-composio-http.ts
+cursor-static-mcp-cli.ts
+openai-agents-composio-cli.ts
+src/
+
+# local-only: demos and media
+examples/
+media/
