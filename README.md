@@ -6,7 +6,7 @@ Interactive terminal chat powered by the [Cursor SDK](https://cursor.com) and [C
 
 ```
 index.ts              # CLI entry point — readline chat loop + streaming output
-composio-runtime.ts   # Composio session, MCP config, agent cache
+runtime.ts   # Composio session, MCP config, agent cache
 ```
 
 ## Prerequisites
